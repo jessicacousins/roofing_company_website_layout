@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New England Roofing Experts | Professional Roofing Services</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --primary-color: #1a1a1a;
+        --secondary-color: #0071e3;
+        --accent-color: #ff3b30;
+        --background-color: #ffffff;
+        --surface-color: #f5f5f7;
+        --text-color: #1d1d1f;
+        --secondary-text: #86868b;
+        --border-color: #d2d2d7;
+        --success-color: #34c759;
+        --eco-color: #30d158;
+        --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+        --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+        --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+        --transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+        --radius-sm: 8px;
+        --radius-md: 12px;
+        --radius-lg: 20px;
+      }
+
+      /* Global Reset & Base Styles */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+        line-height: 1.5;
+        color: var(--text-color);
+        background-color: var(--background-color);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      @media (min-width: 768px) {
+        .container {
+          padding: 0 48px;
+        }
+      }
+
+      /* Typography */
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 600;
+        line-height: 1.2;
+        margin-bottom: 16px;
+        color: var(--primary-color);
+      }
+
+      h1 {
+        font-size: 48px;
+        letter-spacing: -0.5px;
+      }
+
+      h2 {
+        font-size: 36px;
+        letter-spacing: -0.3px;
+      }
+
+      h3 {
+        font-size: 24px;
+        letter-spacing: -0.2px;
+      }
+
+      p {
+        margin-bottom: 16px;
+        color: var(--text-color);
+      }
+
+      a {
+        color: var(--secondary-color);
+        text-decoration: none;
+        transition: var(--transition);
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      /* Header & Navigation */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background-color: rgba(255, 255, 255, 0.8);
+        backdrop-filter: saturate(180%) blur(20px);
+        border-bottom: 1px solid var(--border-color);
+        padding: 12px 0;
+        box-shadow: var(--shadow-sm);
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        font-size: 24px;
+        font-weight: 700;
+        color: var(--primary-color);
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 32px;
+      }
+
+      .nav-links a {
+        color: var(--text-color);
+        font-weight: 500;
+        padding: 8px 0;
+        position: relative;
+      }
+
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background-color: var(--secondary-color);
+        transition: width 0.3s ease;
+      }
+
+      .nav-links a:hover::after {
+        width: 100%;
+      }
+
+      .nav-links a:hover {
+        text-decoration: none;
+      }
+
+      /* Hero Section */
+      .hero {
+        text-align: center;
+        padding: 80px 0;
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        border-radius: var(--radius-lg);
+        margin-bottom: 64px;
+      }
+
+      .hero h1 {
+        font-size: 56px;
+        margin-bottom: 24px;
+        background: linear-gradient(
+          90deg,
+          var(--primary-color),
+          var(--secondary-color)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .hero p {
+        font-size: 20px;
+        max-width: 600px;
+        margin: 0 auto 32px;
+        color: var(--secondary-text);
+      }
+
+      /* Buttons */
+      .btn {
+        display: inline-block;
+        padding: 12px 24px;
+        background-color: var(--secondary-color);
+        color: white;
+        border: none;
+        border-radius: var(--radius-sm);
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: var(--transition);
+        text-align: center;
+      }
+
+      .btn:hover {
+        background-color: #0077ed;
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-md);
+        text-decoration: none;
+      }
+
+      .btn:active {
+        transform: translateY(0);
+      }
+
+      .btn-secondary {
+        background-color: transparent;
+        color: var(--secondary-color);
+        border: 1px solid var(--secondary-color);
+      }
+
+      .btn-secondary:hover {
+        background-color: rgba(0, 113, 227, 0.1);
+      }
+
+      .btn-large {
+        padding: 16px 32px;
+        font-size: 18px;
+      }
+
+      /* Section Styles */
+      section {
+        padding: 80px 0;
+      }
+
+      .section-header {
+        text-align: center;
+        margin-bottom: 48px;
+      }
+
+      .section-header h2 {
+        margin-bottom: 16px;
+      }
+
+      .section-header p {
+        max-width: 700px;
+        margin: 0 auto;
+        color: var(--secondary-text);
+      }
+
+      /* Services Section */
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 32px;
+      }
+
+      .service-card {
+        background-color: white;
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        box-shadow: var(--shadow-sm);
+        transition: var(--transition);
+        border: 1px solid var(--border-color);
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .service-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .service-image {
+        height: 200px;
+        background-size: cover;
+        background-position: center;
+      }
+
+      .service-content {
+        padding: 24px;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .service-content h3 {
+        margin-bottom: 12px;
+      }
+
+      .service-content p {
+        color: var(--secondary-text);
+        margin-bottom: 16px;
+        flex-grow: 1;
+      }
+
+      .service-price {
+        font-size: 20px;
+        font-weight: 600;
+        color: var(--secondary-color);
+        margin-bottom: 16px;
+      }
+
+      /* Pricing Section */
+      .pricing-section {
+        background-color: var(--surface-color);
+        border-radius: var(--radius-lg);
+        padding: 48px;
+      }
+
+      .pricing-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 32px;
+      }
+
+      .pricing-table th,
+      .pricing-table td {
+        padding: 16px;
+        text-align: left;
+        border-bottom: 1px solid var(--border-color);
+      }
+
+      .pricing-table th {
+        font-weight: 600;
+        color: var(--secondary-text);
+      }
+
+      .pricing-table tr:last-child td {
+        border-bottom: none;
+      }
+
+      .price {
+        font-weight: 600;
+        color: var(--secondary-color);
+      }
+
+      /* Licensing Section */
+      .licensing-card {
+        background-color: white;
+        border-radius: var(--radius-md);
+        padding: 32px;
+        box-shadow: var(--shadow-sm);
+        margin-bottom: 32px;
+      }
+
+      .license-list {
+        list-style-type: none;
+        padding: 0;
+      }
+
+      .license-list li {
+        padding: 12px 0;
+        border-bottom: 1px solid var(--border-color);
+        display: flex;
+        align-items: center;
+      }
+
+      .license-list li:last-child {
+        border-bottom: none;
+      }
+
+      .license-list li i {
+        color: var(--success-color);
+        margin-right: 16px;
+        font-size: 20px;
+      }
+
+      .disclaimer {
+        background-color: rgba(255, 59, 48, 0.1);
+        border-left: 4px solid var(--accent-color);
+        padding: 16px;
+        border-radius: var(--radius-sm);
+        margin-top: 32px;
+      }
+
+      .disclaimer h4 {
+        color: var(--accent-color);
+        margin-bottom: 8px;
+      }
+
+      /* Eco-Friendly Section */
+      .eco-section {
+        background: linear-gradient(135deg, #e6f7e9 0%, #d4f1d9 100%);
+        border-radius: var(--radius-lg);
+        padding: 48px;
+      }
+
+      .eco-features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 32px;
+        margin-top: 32px;
+      }
+
+      .eco-feature {
+        background-color: white;
+        border-radius: var(--radius-md);
+        padding: 24px;
+        box-shadow: var(--shadow-sm);
+        text-align: center;
+      }
+
+      .eco-feature i {
+        font-size: 48px;
+        color: var(--eco-color);
+        margin-bottom: 16px;
+      }
+
+      /* Estimate Form */
+      .estimate-form {
+        background-color: white;
+        border-radius: var(--radius-md);
+        padding: 40px;
+        box-shadow: var(--shadow-md);
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .form-group {
+        margin-bottom: 24px;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 500;
+        color: var(--text-color);
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        width: 100%;
+        padding: 12px 16px;
+        font-size: 16px;
+        border: 1px solid var(--border-color);
+        border-radius: var(--radius-sm);
+        background-color: white;
+        transition: var(--transition);
+        font-family: inherit;
+      }
+
+      .form-group input:focus,
+      .form-group select:focus,
+      .form-group textarea:focus {
+        outline: none;
+        border-color: var(--secondary-color);
+        box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.2);
+      }
+
+      .form-group textarea {
+        resize: vertical;
+        min-height: 120px;
+      }
+
+      /* Footer */
+      footer {
+        padding: 48px 0;
+        background-color: var(--surface-color);
+        border-top: 1px solid var(--border-color);
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 32px;
+        margin-bottom: 32px;
+      }
+
+      .footer-column h4 {
+        margin-bottom: 16px;
+        font-size: 18px;
+      }
+
+      .footer-column ul {
+        list-style-type: none;
+        padding: 0;
+      }
+
+      .footer-column ul li {
+        margin-bottom: 12px;
+      }
+
+      .footer-column ul li a {
+        color: var(--secondary-text);
+      }
+
+      .footer-bottom {
+        text-align: center;
+        padding-top: 24px;
+        border-top: 1px solid var(--border-color);
+        color: var(--secondary-text);
+      }
+
+      /* Animations */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .fade-in {
+        animation: fadeIn 0.6s ease-out forwards;
+      }
+
+      @media (max-width: 768px) {
+        .nav-links {
+          flex-direction: column;
+          gap: 16px;
+        }
+
+        .hero h1 {
+          font-size: 36px;
+        }
+
+        .hero p {
+          font-size: 16px;
+        }
+
+        .pricing-table {
+          font-size: 14px;
+        }
+
+        .pricing-table th,
+        .pricing-table td {
+          padding: 12px 8px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="container">
+        <div class="logo"><i class="fas fa-home"></i> New England Roofing</div>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#licensing">Licensing</a>
+          <a href="#eco">Eco-Friendly</a>
+          <a href="#estimate">Get Estimate</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero fade-in">
+        <div class="container">
+          <h1>Professional Roofing Services in New England</h1>
+          <p>
+            Protecting your home with quality craftsmanship and eco-friendly
+            solutions
+          </p>
+          <a href="#estimate" class="btn btn-large">Get a Free Estimate</a>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="container fade-in">
+        <div class="section-header">
+          <h2>Our Roofing Services</h2>
+          <p>
+            We offer a variety of roofing styles to suit your home and budget
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div
+              class="service-image"
+              style="
+                background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+              "
+            ></div>
+            <div class="service-content">
+              <h3>Asphalt Shingles</h3>
+              <p>
+                Durable and cost-effective option available in various colors
+                and styles. Perfect for New England's changing weather
+                conditions.
+              </p>
+              <div class="service-price">Starting at $5,000</div>
+              <a href="#estimate" class="btn">Get Quote</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div
+              class="service-image"
+              style="
+                background-image: url('https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+              "
+            ></div>
+            <div class="service-content">
+              <h3>Metal Roofing</h3>
+              <p>
+                Long-lasting and energy-efficient solution that withstands harsh
+                weather. Available in standing seam and metal shingle styles.
+              </p>
+              <div class="service-price">Starting at $12,000</div>
+              <a href="#estimate" class="btn">Get Quote</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div
+              class="service-image"
+              style="
+                background-image: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+              "
+            ></div>
+            <div class="service-content">
+              <h3>Slate & Tile</h3>
+              <p>
+                Premium roofing option with unmatched beauty and longevity.
+                Classic look that adds value to any home.
+              </p>
+              <div class="service-price">Starting at $20,000</div>
+              <a href="#estimate" class="btn">Get Quote</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div
+              class="service-image"
+              style="
+                background-image: url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+              "
+            ></div>
+            <div class="service-content">
+              <h3>Cedar Shake</h3>
+              <p>
+                Natural beauty with excellent insulation properties. Treated to
+                resist rot and insects for New England's climate.
+              </p>
+              <div class="service-price">Starting at $15,000</div>
+              <a href="#estimate" class="btn">Get Quote</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div
+              class="service-image"
+              style="
+                background-image: url('https://images.unsplash.com/photo-1580080213585-7a599814c4cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+              "
+            ></div>
+            <div class="service-content">
+              <h3>Flat Roofing</h3>
+              <p>
+                Specialized solutions for commercial and residential flat roofs.
+                Options include EPDM, TPO, and modified bitumen.
+              </p>
+              <div class="service-price">Starting at $8,000</div>
+              <a href="#estimate" class="btn">Get Quote</a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div
+              class="service-image"
+              style="
+                background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+              "
+            ></div>
+            <div class="service-content">
+              <h3>Roof Repair</h3>
+              <p>
+                Expert repair services for leaks, storm damage, and general
+                wear. Quick response to protect your home from further damage.
+              </p>
+              <div class="service-price">Starting at $300</div>
+              <a href="#estimate" class="btn">Get Quote</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="pricing" class="container fade-in">
+        <div class="section-header">
+          <h2>Pricing & Estimates</h2>
+          <p>
+            Transparent pricing with no hidden fees. Contact us for a
+            personalized estimate.
+          </p>
+        </div>
+
+        <div class="pricing-section">
+          <h3>Roofing Cost Estimates</h3>
+          <p>
+            The following table provides average costs for roofing projects in
+            New England. Actual prices may vary based on roof size, complexity,
+            and materials selected.
+          </p>
+
+          <table class="pricing-table">
+            <thead>
+              <tr>
+                <th>Roof Type</th>
+                <th>Size (sq ft)</th>
+                <th>Material Cost</th>
+                <th>Labor Cost</th>
+                <th>Total Estimate</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Asphalt Shingles</td>
+                <td>1,500</td>
+                <td>$3,000 - $4,500</td>
+                <td>$2,000 - $3,000</td>
+                <td class="price">$5,000 - $7,500</td>
+              </tr>
+              <tr>
+                <td>Metal Roofing</td>
+                <td>1,500</td>
+                <td>$7,000 - $10,000</td>
+                <td>$4,000 - $6,000</td>
+                <td class="price">$11,000 - $16,000</td>
+              </tr>
+              <tr>
+                <td>Slate & Tile</td>
+                <td>1,500</td>
+                <td>$12,000 - $18,000</td>
+                <td>$6,000 - $9,000</td>
+                <td class="price">$18,000 - $27,000</td>
+              </tr>
+              <tr>
+                <td>Cedar Shake</td>
+                <td>1,500</td>
+                <td>$9,000 - $12,000</td>
+                <td>$5,000 - $7,000</td>
+                <td class="price">$14,000 - $19,000</td>
+              </tr>
+              <tr>
+                <td>Flat Roofing</td>
+                <td>1,500</td>
+                <td>$4,500 - $7,000</td>
+                <td>$3,000 - $4,500</td>
+                <td class="price">$7,500 - $11,500</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p style="margin-top: 24px">
+            <strong>Note:</strong> These are average estimates. For an accurate
+            quote tailored to your specific needs, please contact us for a free
+            on-site assessment.
+          </p>
+        </div>
+      </section>
+
+      <!-- Licensing Section -->
+      <section id="licensing" class="container fade-in">
+        <div class="section-header">
+          <h2>Licensing Requirements in Massachusetts</h2>
+          <p>
+            Understanding the necessary licenses and permits for your roofing
+            project
+          </p>
+        </div>
+
+        <div class="licensing-card">
+          <h3>Massachusetts State Licensing</h3>
+          <p>
+            In Massachusetts, roofing contractors must be registered with the
+            Office of Consumer Affairs and Business Regulation. This
+            registration ensures that contractors meet minimum requirements for
+            experience and insurance.
+          </p>
+
+          <ul class="license-list">
+            <li>
+              <i class="fas fa-check-circle"></i> Home Improvement Contractor
+              (HIC) Registration
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i> Construction Supervisor
+              License (CSL) for projects over $1,000
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i> Liability Insurance (minimum
+              $500,000)
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i> Workers' Compensation
+              Insurance
+            </li>
+          </ul>
+        </div>
+
+        <div class="licensing-card">
+          <h3>Local Permit Requirements</h3>
+          <p>
+            Beyond state requirements, most Massachusetts cities and towns
+            require permits for roofing work. The specific requirements vary by
+            municipality.
+          </p>
+
+          <ul class="license-list">
+            <li>
+              <i class="fas fa-check-circle"></i> Building Permit from local
+              Building Department
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i> Zoning Compliance Review
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i> Historical Commission Approval
+              (in historic districts)
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i> Wetlands Protection Permit (if
+              applicable)
+            </li>
+          </ul>
+        </div>
+
+        <div class="disclaimer">
+          <h4>Important Disclaimer</h4>
+          <p>
+            Some towns and cities in Massachusetts have specific requirements
+            that may exceed state minimums. These can include additional
+            permits, specific materials restrictions, or special inspections.
+            Always check with your local building department before starting any
+            roofing project. Our team is familiar with requirements throughout
+            New England and will ensure all necessary permits and approvals are
+            obtained for your project.
+          </p>
+        </div>
+      </section>
+
+      <!-- Eco-Friendly Section -->
+      <section id="eco" class="container fade-in">
+        <div class="section-header">
+          <h2>Eco-Friendly Roofing Solutions</h2>
+          <p>
+            Sustainable roofing options that reduce environmental impact and
+            save energy
+          </p>
+        </div>
+
+        <div class="eco-section">
+          <h3>Our Commitment to Sustainability</h3>
+          <p>
+            We believe in providing roofing solutions that not only protect your
+            home but also minimize environmental impact. Our eco-friendly
+            options help reduce energy consumption and utilize sustainable
+            materials.
+          </p>
+
+          <div class="eco-features">
+            <div class="eco-feature">
+              <i class="fas fa-solar-panel"></i>
+              <h4>Solar-Ready Roofs</h4>
+              <p>
+                Roofing systems designed to easily integrate solar panels,
+                reducing your reliance on traditional energy sources.
+              </p>
+            </div>
+
+            <div class="eco-feature">
+              <i class="fas fa-recycle"></i>
+              <h4>Recycled Materials</h4>
+              <p>
+                Roofing options made from recycled content, including metal,
+                rubber, and composite shingles.
+              </p>
+            </div>
+
+            <div class="eco-feature">
+              <i class="fas fa-leaf"></i>
+              <h4>Cool Roofs</h4>
+              <p>
+                Reflective roofing materials that reduce heat absorption,
+                lowering cooling costs by up to 15%.
+              </p>
+            </div>
+
+            <div class="eco-feature">
+              <i class="fas fa-tint"></i>
+              <h4>Rainwater Harvesting</h4>
+              <p>
+                Roofing systems designed to collect and reuse rainwater for
+                irrigation and other non-potable uses.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Estimate Section -->
+      <section id="estimate" class="container fade-in">
+        <div class="section-header">
+          <h2>Get a Free Estimate</h2>
+          <p>
+            Contact us today for a no-obligation roofing assessment and quote
+          </p>
+        </div>
+
+        <form class="estimate-form" id="estimateForm">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required />
+          </div>
+
+          <div class="form-group">
+            <label for="address">Property Address</label>
+            <input type="text" id="address" name="address" required />
+          </div>
+
+          <div class="form-group">
+            <label for="city">City/Town</label>
+            <input type="text" id="city" name="city" required />
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option value="new-roof">New Roof Installation</option>
+              <option value="roof-repair">Roof Repair</option>
+              <option value="roof-replacement">Roof Replacement</option>
+              <option value="inspection">Roof Inspection</option>
+              <option value="emergency">Emergency Service</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Additional Details</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Please provide any additional information about your roofing needs..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn" style="width: 100%">
+            Request Free Estimate
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h4>New England Roofing</h4>
+            <p>
+              Professional roofing services across Massachusetts and New
+              England. Quality craftsmanship you can trust.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">Roof Installation</a></li>
+              <li><a href="#services">Roof Repair</a></li>
+              <li><a href="#services">Roof Replacement</a></li>
+              <li><a href="#services">Emergency Services</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#licensing">Licensing</a></li>
+              <li><a href="#eco">Eco-Friendly Options</a></li>
+              <li><a href="#careers">Careers</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Contact Us</h4>
+            <ul>
+              <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+              <li>
+                <i class="fas fa-envelope"></i> info@newenglandroofing.com
+              </li>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 123 Main St, Boston, MA
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2023 New England Roofing. All rights reserved. | Licensed &
+            Insured in Massachusetts
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+
+          const targetId = this.getAttribute("href");
+          if (targetId === "#") return;
+
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            window.scrollTo({
+              top: targetElement.offsetTop - 80,
+              behavior: "smooth",
+            });
+          }
+        });
+      });
+
+      // Form submission handling
+      document
+        .getElementById("estimateForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Get form values
+          const formData = new FormData(this);
+          const name = formData.get("name");
+          const email = formData.get("email");
+          const phone = formData.get("phone");
+          const address = formData.get("address");
+          const city = formData.get("city");
+          const service = formData.get("service");
+          const message = formData.get("message");
+
+          console.log("Form submitted with the following data:", {
+            name,
+            email,
+            phone,
+            address,
+            city,
+            service,
+            message,
+          });
+
+          // success message
+          const formContainer = this.parentElement;
+          const originalContent = formContainer.innerHTML;
+
+          formContainer.innerHTML = `
+                <div style="text-align: center; padding: 40px;">
+                    <i class="fas fa-check-circle" style="font-size: 64px; color: var(--success-color); margin-bottom: 24px;"></i>
+                    <h3>Thank You, ${name}!</h3>
+                    <p>Your estimate request has been submitted successfully. We'll contact you within 24 hours to discuss your roofing needs.</p>
+                    <button class="btn" style="margin-top: 24px;" onclick="location.reload()">Submit Another Request</button>
+                </div>
+            `;
+        });
+
+      // Fade-in animation to elements when they come into view
+      const observerOptions = {
+        root: null,
+        rootMargin: "0px",
+        threshold: 0.1,
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("fade-in");
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll("section").forEach((section) => {
+        observer.observe(section);
+      });
+    </script>
+  </body>
+</html>
